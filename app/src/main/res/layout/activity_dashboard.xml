@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Dashboard"
+    android:background="@drawable/bg2">
+
+
+    <ImageView
+        android:id="@+id/titleGif"
+        android:layout_width="730dp"
+        android:layout_height="597dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="-240dp"
+        android:contentDescription="Animasi Judul"
+        android:src="@drawable/title_gif" />
+
+    <ImageButton
+        android:id="@+id/buttonBack"
+        android:layout_width="199dp"
+        android:layout_height="107dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="576dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="-10dp"
+        android:layout_marginEnd="-44dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/ic_back_button"
+        android:contentDescription="Tombol Kembali" />
+
+    <ImageButton
+        android:id="@+id/organKotak"
+        android:layout_width="264dp"
+        android:layout_height="212dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="219dp"
+        android:layout_marginBottom="44dp"
+        android:background="@drawable/organ_gambar"
+        android:contentDescription="Bagian Kerangka" />
+
+    <ImageButton
+        android:id="@+id/kerangkaKotak"
+        android:layout_width="244dp"
+        android:layout_height="201dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="45dp"
+        android:background="@drawable/kerangka_gambar"
+        android:contentDescription="Bagian Kerangka"
+        android:elevation="10dp" />
+
+    <ImageButton
+        android:id="@+id/tubuhKotak"
+        android:layout_width="273dp"
+        android:layout_height="208dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="463dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="47dp"
+        android:background="@drawable/tubuh_gambar"
+        android:contentDescription="Bagian Kerangka" />
+
+
+</RelativeLayout>

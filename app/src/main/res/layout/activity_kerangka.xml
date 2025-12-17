@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".KerangkaActivity"
+    android:background="@drawable/bg_kerangka">
+
+    <ImageView
+        android:id="@+id/characterImage"
+        android:layout_width="624dp"
+        android:layout_height="314dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="-25dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="268dp"
+        android:layout_marginBottom="4dp"
+        android:src="@drawable/character" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="468dp"
+        android:layout_height="302dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="44dp"
+        android:layout_marginEnd="360dp"
+        android:layout_marginBottom="-17dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/alat"
+        tools:layout_editor_absoluteX="-76dp" />
+
+    <ImageButton
+        android:id="@+id/boardImage"
+        android:layout_width="430dp"
+        android:layout_height="309dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="15dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/board" />
+
+    <ImageButton
+        android:id="@+id/buttonBack"
+        android:layout_width="199dp"
+        android:layout_height="107dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="583dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="-24dp"
+        android:layout_marginEnd="-51dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/ic_back_button" />
+
+</RelativeLayout>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/bg_play">
+
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="680dp"
+        android:layout_height="358dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-127dp"
+        android:layout_marginBottom="-13dp"
+        app:srcCompat="@drawable/kanan_character" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="700dp"
+        android:layout_height="800dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="101dp"
+        android:layout_marginTop="-148dp"
+        android:layout_marginEnd="128dp"
+        android:layout_marginBottom="44dp"
+        app:srcCompat="@drawable/titletext" />
+
+    <ImageView
+        android:id="@+id/leftCharacter"
+        android:layout_width="760dp"
+        android:layout_height="421dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="-29dp"
+        android:layout_marginBottom="-10dp"
+        android:src="@drawable/left_character" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="637dp"
+        android:layout_height="370dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="-255dp"
+        android:layout_marginBottom="-88dp"
+        app:srcCompat="@drawable/right_character" />
+
+    <ImageButton
+        android:id="@+id/button_music"
+        android:layout_width="127dp"
+        android:layout_height="132dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="-21dp"
+        android:layout_marginTop="-26dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/music_icon" />
+
+    <ImageButton
+        android:id="@+id/button_info"
+        android:layout_width="60dp"
+        android:layout_height="88dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="58dp"
+        android:layout_marginTop="-9dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/info_icon" />
+
+    <ImageButton
+        android:id="@+id/button_question"
+        android:layout_width="wrap_content"
+        android:layout_height="109dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="661dp"
+        android:layout_marginTop="-10dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/question_icon" />
+
+    <ImageButton
+        android:id="@+id/button_play"
+        android:layout_width="500dp"
+        android:layout_height="143dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="96dp"
+        android:layout_marginTop="208dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/play_icon" />
+
+</RelativeLayout>
